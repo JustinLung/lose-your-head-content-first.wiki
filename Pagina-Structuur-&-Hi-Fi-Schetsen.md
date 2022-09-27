@@ -11,6 +11,6 @@ Op de story pagina, worden alle stories op een rijtje gezet.
 In de story detail wordt de content van 1 story getoond.
 
 ## Hi-Fi Schetsen
-[Hi Fi Schetsen](https://github.com/JustinLung/lose-your-head-content-first/blob/main/docs/hi-fi-schetsen.jpg?raw=true)
-[Hi Fi Schets Homepage](https://github.com/JustinLung/lose-your-head-content-first/blob/main/docs/hi-fi-schets-homepage.jpg?raw=true)
+![Hi Fi Schetsen](https://github.com/JustinLung/lose-your-head-content-first/blob/main/docs/hi-fi-schetsen.jpg?raw=true)
+![Hi Fi Schets Homepage](https://github.com/JustinLung/lose-your-head-content-first/blob/main/docs/hi-fi-schets-homepage.jpg?raw=true)
 
